@@ -40,6 +40,7 @@ CLASS ZCL_ZGW_OPENAPI_TEST_DPC_EXT IMPLEMENTATION.
           ls_message       TYPE scx_t100key,
           lv_bname         TYPE bname.
 
+
 *   Read keys from request
     lt_keys = io_tech_request_context->get_keys( ).
 
